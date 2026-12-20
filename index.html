@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Master Composing — free image tools and a live job discovery portal.">
+  <meta name="theme-color" content="#101c3a">
+  <title> Master Composing — Image Tools & Career Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Pixora home"><span class="brand-mark">M</span><span> Master Composing <span class="brand-dot">.</span></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+    <a class="nav-link active" href="#home">Home</a>
+    <a class="nav-link" href="#resize">Image Resize</a>
+    <a class="nav-link" href="#remove">Background Remover</a>
+    <a class="nav-link" href="#jobs">Latest Jobs</a>
+    <a class="nav-link nav-contact" href="#contact">Contact Us</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero section" id="home">
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="pulse"></span> YOUR CREATIVE & CAREER TOOLKIT</span>
+      <h1>Make every image<br> <span class="gradient-text">picture perfect.</span></h1>
+      <p class="hero-lead">Simple, powerful image tools and fresh career opportunities — all in one place. Create more, worry less, and move forward.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#resize">Explore image tools <span>↗</span></a>
+        <a class="btn btn-secondary" href="#jobs">Explore jobs</a>
+      </div>
+      <div class="hero-proof"><div class="proof-icon">✦</div><span>Easy to use</span><i></i><span>Privacy-conscious</span><i></i><span>Mobile ready</span></div>
+    </div>
+    <div class="hero-art" aria-label="Image editing illustration">
+      <div class="art-glow"></div>
+      <div class="art-card art-back"><div class="art-sun"></div><div class="art-mountain"></div><div class="art-mountain second"></div></div>
+      <div class="art-card art-front"><div class="art-toolbar"><b></b><b></b><b></b><span>PIXORA STUDIO</span></div><div class="checker"><div class="portrait-shape"><div class="portrait-head"></div><div class="portrait-body"></div></div></div><div class="art-label"><span class="label-check">✓</span> Background removed</div></div>
+      <div class="float-chip chip-top">✧  Creative freedom </div><div class="float-chip chip-bottom"><span class="chip-dot"></span> Ready to export</div>
+    </div>
+  </section>
+
+  <section class="trust-strip"><div><strong>01</strong><span>Resize images</span></div><div><strong>02</strong><span>Remove backgrounds</span></div><div><strong>03</strong><span>Discover opportunities</span></div></section>
+
+  <section class="section services-section">
+    <div class="section-heading"><div><span class="eyebrow">TOOLS THAT WORK FOR YOU</span><h2>Everything you need,<br><span class="muted-heading">nothing you don't.</span></h2></div><p>Get practical results with focused tools designed to keep your workflow quick and uncomplicated.</p></div>
+    <div class="service-grid">
+      <a class="service-card resize-card" href="#resize"><div class="service-icon">↗</div><span class="card-kicker">IMAGE TOOL 01</span><h3>Image Resizer</h3><p>Change image dimensions, keep proportions, and export in your preferred format.</p><span class="card-link">Resize an image <b>→</b></span><div class="mini-art resize-mini"><div></div><div></div><div></div></div></a>
+      <a class="service-card remove-card" href="#remove"><div class="service-icon">✦</div><span class="card-kicker">IMAGE TOOL 02</span><h3>Background Remover</h3><p>Separate your subject from its background and download a transparent PNG.</p><span class="card-link">Remove background <b>→</b></span><div class="mini-art remove-mini"><div class="mini-person"></div></div></a>
+      <a class="service-card jobs-card" href="#jobs"><div class="service-icon">⌘</div><span class="card-kicker">CAREER TOOL 03</span><h3>Latest Jobs</h3><p>Explore current opportunities, search roles, and review application details.</p><span class="card-link">Find opportunities <b>→</b></span><div class="mini-art jobs-mini"><div>✧</div><div>▤</div><div>↗</div></div></a>
+    </div>
+  </section>
+
+  <section class="section tool-section" id="resize">
+    <div class="tool-intro"><span class="eyebrow">IMAGE TOOL 01</span><h2>Resize images.<br><span class="muted-heading">Keep the quality.</span></h2><p>Set the exact dimensions you need. Your image is processed in your browser — it is not uploaded to our server.</p><div class="feature-points"><span>✓ Aspect ratio lock</span><span>✓ PNG, JPEG & WebP export</span><span>✓ Quality control</span></div></div>
+    <div class="tool-panel">
+      <div class="panel-head"><div><span class="panel-step">01 / UPLOAD</span><h3>Image resizer</h3></div><span class="privacy-pill">🔒 On-device</span></div>
+      <label class="dropzone" id="resizeDrop" for="resizeFile"><input id="resizeFile" type="file" accept="image/png,image/jpeg,image/webp,image/gif"><span class="upload-symbol">↑</span><strong>Drop your image here</strong><span>or <u>browse files</u> · PNG, JPG, WebP</span></label>
+      <div class="editor-area hidden" id="resizeEditor">
+        <div class="preview-wrap"><img id="resizePreview" alt="Selected image preview"></div>
+        <div class="file-meta" id="resizeMeta"></div>
+        <div class="field-grid">
+          <label>Width (px)<input id="resizeWidth" type="number" min="1" max="12000" value="800"></label>
+          <label>Height (px)<input id="resizeHeight" type="number" min="1" max="12000" value="600"></label>
+        </div>
+        <label class="check-line"><input type="checkbox" id="keepRatio" checked> Keep aspect ratio</label>
+        <label class="range-label">Image quality <output id="qualityValue">90%</output><input type="range" id="resizeQuality" min="10" max="100" value="90"></label>
+        <label class="select-label">Export format<select id="resizeFormat"><option value="image/png">PNG</option><option value="image/jpeg">JPEG</option><option value="image/webp">WebP</option></select></label>
+        <div class="button-row"><button class="btn btn-primary" id="resizeDownload">Download resized image</button><button class="btn btn-quiet" id="resizeReset">Change image</button></div>
+      </div>
+      <p class="tool-status" id="resizeStatus" role="status"></p>
+    </div>
+  </section>
+
+  <section class="section remove-section" id="remove">
+    <div class="tool-intro"><span class="eyebrow">IMAGE TOOL 02</span><h2>Goodbye background.<br><span class="muted-heading">Hello possibilities.</span></h2><p>Upload a photo to create a clean cutout. The removal engine runs through the Master processing service powered by the open-source rembg project.</p><div class="feature-points"><span>✓ Transparent PNG</span><span>✓ AI-powered segmentation</span><span>✓ Download your result</span></div><a class="repo-link" href="https://github.com/danielgatis/rembg" target="_blank" rel="noopener">Explore the open-source rembg project ↗</a></div>
+    <div class="tool-panel">
+      <div class="panel-head"><div><span class="panel-step">02 / REMOVE</span><h3>Background remover</h3></div><span class="privacy-pill">PNG output</span></div>
+      <label class="dropzone" id="removeDrop" for="removeFile"><input id="removeFile" type="file" accept="image/png,image/jpeg,image/webp"><span class="upload-symbol">✦</span><strong>Choose an image to process</strong><span>JPG, PNG or WebP · Max 12 MB</span></label>
+      <div class="editor-area hidden" id="removeEditor"><div class="preview-wrap checker-preview"><img id="removePreview" alt="Background removed preview"></div><div class="file-meta" id="removeMeta"></div><div class="button-row"><button class="btn btn-primary" id="removeButton">Remove background</button><button class="btn btn-quiet" id="removeChange">Change image</button></div><a class="btn btn-secondary hidden download-link" id="removeDownload" download="pixora-background-removed.png">Download transparent PNG</a></div>
+      <p class="tool-status" id="removeStatus" role="status">Connect the Python backend to enable AI background removal.</p>
+    </div>
+  </section>
+
+  <section class="jobs-section" id="jobs">
+    <div class="section jobs-inner">
+      <div class="section-heading jobs-heading"><div><span class="eyebrow">CAREER OPPORTUNITIES</span><h2>Your next move<br><span class="muted-heading">starts right here.</span></h2></div><p>Search opportunities from a public jobs feed. Review the employer's listing before applying.</p></div>
+      <div class="jobs-toolbar"><div class="search-box"><span>⌕</span><input id="jobSearch" type="search" placeholder="Job title, company or keyword..." aria-label="Search jobs"></div><select id="jobType" aria-label="Filter by job type"><option value="">All job types</option><option value="full_time">Full time</option><option value="part_time">Part time</option><option value="contract">Contract</option><option value="remote">Remote</option></select><button class="btn btn-primary" id="jobSearchButton">Search jobs</button></div>
+      <div class="jobs-meta"><span id="jobsCount">Loading opportunities…</span><button class="text-button" id="refreshJobs">↻ Refresh listings</button></div>
+      <div class="jobs-grid" id="jobsList"><div class="jobs-loading"><span class="spinner"></span>Finding current opportunities…</div></div>
+      <p class="jobs-disclaimer">Listings are retrieved from the public Arbeitnow jobs API. Availability, eligibility and closing dates may change; always confirm details with the employer.</p>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contact">
+    <div class="contact-copy"><span class="eyebrow">LET'S TALK</span><h2>Have a question?<br><span class="muted-heading">We're listening.</span></h2><p>Need help with a tool or have a suggestion? Send a message and tell us how we can help.</p><div class="contact-detail"><span class="contact-icon">✉</span><div><small>EMAIL</small><strong>mastercomposingchoti@gmail.com</strong></div></div><div class="contact-detail"><span class="contact-icon">◷</span><div><small>RESPONSE TIME</small><strong>Usually within 1 business days</strong></div></div></div>
+    <form class="contact-form" id="contactForm"><h3>Send us a message</h3><div class="field-grid"><label>Your name<input name="name" required placeholder="Full name"></label><label>Email address<input name="email" type="email" required placeholder="you@example.com"></label></div><label>Subject<input name="subject" required placeholder="How can we help?"></label><label>Your message<textarea name="message" rows="5" required placeholder="Write your message here..."></textarea></label><button class="btn btn-primary" type="submit">Prepare email <span>→</span></button><p class="form-note" id="contactStatus" role="status">This form opens your email application; configure a form service for direct submissions.</p></form>
+  </section>
+</main>
+
+<footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">M</span><span> Master Composing <span class="brand-dot">.</span></span></a><p> Tools for better images.<br>Opportunities for what's next.</p><div class="footer-nav"><a href="#resize">Image Resize</a><a href="#remove">Background Remover</a><a href="#jobs">Latest Jobs</a><a href="#contact">Contact</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> Master Composing. All rights reserved.</span><span>Built for creativity and opportunity.</span></div></footer>
+<script src="app.js"></script>
+</body>
+</html>
