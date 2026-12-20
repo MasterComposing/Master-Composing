@@ -1,4 +1,4 @@
-# Pixora — Image Tools & Career Portal
+# Master Composing — Image Tools & Career Portal
 
 Responsive website with five sections: Home, Image Resize, Background Remover, Latest Jobs and Contact Us.
 
@@ -11,7 +11,7 @@ Responsive website with five sections: Home, Image Resize, Background Remover, L
 ## Project structure
 
 ```text
-pixora-website/
+Master Composing-website/
 ├── index.html
 ├── styles.css
 ├── app.js
